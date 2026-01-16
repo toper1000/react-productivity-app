@@ -1,0 +1,42 @@
+.rainContainer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.fallingQuote {
+    position: absolute;
+    top: -25vh;
+    white-space: wrap;
+    color: #666;
+    opacity: 0.25;
+    font-family: 'Courier New', monospace;
+    
+    animation-name: fallAndWait;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes fallAndWait {
+
+    0% {
+        top: -25vh;
+        opacity: 0.25;
+    }
+    50% {
+        top: 125vh;
+        opacity: 0.25;
+    }
+
+
+    50.01% {
+        opacity: 0;
+        top: 125vh;
+    }
+    100% {
+        opacity: 0;
+        top: 125vh;
+    }
+}

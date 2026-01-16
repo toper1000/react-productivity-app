@@ -1,0 +1,24 @@
+* {
+    box-sizing: border-box;
+}
+.card {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 300px;
+    max-height: 500px;
+    text-align: center;
+    border: 1px solid;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    display: inline-block;
+    margin: 10px;
+}
+.profilePic {
+    height: 200px;
+}
+h2 {
+    font-weight:900;  
+}
+p {
+    text-align: left;
+}

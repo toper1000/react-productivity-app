@@ -1,0 +1,22 @@
+.appGrid {
+    display: grid;
+
+    grid-template-columns: 1fr minmax(600px, 70vw) 1fr;
+    
+    min-height: 100vh;
+    background-color: #f8f8f8;
+    overflow-x: hidden;
+}
+.main {
+    padding-top: 120px; /* may be 100 */
+    min-height: 100vh;  
+    z-index: 10;
+    grid-column: 2;
+    position: relative; 
+}
+.sideColumn {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    pointer-events: none;
+}

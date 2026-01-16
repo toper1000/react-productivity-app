@@ -1,0 +1,126 @@
+.settingsMenuContainer {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    top: 0;
+    left: 0;
+}
+.settings {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 50px;
+}
+.menu {
+    width: 600px;
+    height: 400px;
+    background: white;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.closeBtn {
+    position: absolute;
+    width: 60px;
+    right: 0;
+    margin: 0px;
+    cursor: pointer;
+}
+.pomodoroPhasesTimeContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.header {
+    position: absolute;
+    top: 20px;
+}
+.pomodoroPhasesTime {
+    width: 160px;
+    height: 200px;
+    border: 2px solid hsl(251, 100%, 74%);
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.input {
+    border: none;
+    font-size: 3.5rem;
+    text-align: center;
+    height: 60px;
+    width: 120px;
+}
+.input::-webkit-outer-spin-button,
+.input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.input {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+.phaseName {
+    font-size: 1.7rem;
+    position: absolute;
+    bottom: 0px;
+}
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc; 
+  transition: .4s;        
+  border-radius: 34px;    
+}
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: .4s;        
+  border-radius: 50%;     
+}
+input:checked + .slider {
+  background-color: #2196F3;
+}
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+.notificationSoundContainer {
+    display: flex;
+    align-content: center;
+    margin-top: 20px;
+}
+.notificationSound {
+    display: inline-block;
+    height: 100%;
+    font-size: 1.7rem;
+    flex: 1;
+}

@@ -1,0 +1,164 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.toDoListBox {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.h1 {
+    font-weight: bolder;
+    font-size: 5em;
+    margin: 10px;
+}
+
+.input {
+    width: 400px;
+    height: 60px;
+    font-size: 1.7em;
+    border-radius: 1000px;
+    border: 2px solid hsl(0, 0%, 80%);
+    margin-bottom: 10px;
+    z-index: 1;
+    padding-left: 20px;
+    position: relative;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.input:focus {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.toDoListAddButton {
+    position: relative;
+    left: -35px;
+    width: 120px;
+    height: 59px;
+    font-size: 1.7em;
+    background-color: hsl(113, 100%, 37%);
+    color: white;
+    border-radius: 10px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    border: none;
+    margin-bottom: 10px;
+    padding-right: 27px;
+    text-align: right;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.toDoListAddButton:hover {
+    background-color: hsl(113, 100%, 27%);
+}
+
+.toDoListAddButton:active {
+    background-color: hsl(113, 100%, 22%);
+}
+
+.ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px; 
+}
+
+.ul li {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    list-style-type: none;
+    min-height: 70px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    animation: slideIn 0.3s ease-out forwards;
+}
+
+.ul li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.ul li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    text-align: left;
+    padding: 0 15px;
+    font-weight: 500;
+    color: #333;
+    background: transparent;
+    border: none; 
+}
+
+.ul li button {
+    font-size: 1.2rem;
+    font-weight: bold;
+    height: 45px; 
+    color: white;
+    border-radius: 8px;
+    border: none;
+    margin-left: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.ul li button:nth-child(2) {
+    width: 80px;
+    background-color: #ff5e57;
+}
+.ul li button:nth-child(2):hover {
+    background-color: #ff3b30;
+    transform: scale(1.05);
+}
+
+.ul li button:nth-child(3) {
+    aspect-ratio: 1;
+    width: 45px;
+    background-color: #34ace0; 
+}
+.ul li button:nth-child(3):hover {
+    background-color: #227093;
+    transform: translateY(-2px);
+}
+
+.ul li button:nth-child(4) {
+    aspect-ratio: 1;
+    width: 45px;
+    background-color: #34ace0;
+}
+.ul li button:nth-child(4):hover {
+    background-color: #227093;
+    transform: translateY(2px);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

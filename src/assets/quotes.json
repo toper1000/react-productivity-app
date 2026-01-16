@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "text": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney",
+    "category": "Getting Started"
+  },
+  {
+    "id": 2,
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "category": "Getting Started"
+  },
+  {
+    "id": 3,
+    "text": "You don’t have to be great to start, but you have to start to be great.",
+    "author": "Zig Ziglar",
+    "category": "Getting Started"
+  },
+  {
+    "id": 4,
+    "text": "Amateurs sit and wait for inspiration, the rest of us just get up and go to work.",
+    "author": "Stephen King",
+    "category": "Getting Started"
+  },
+  {
+    "id": 5,
+    "text": "Action is the foundational key to all success.",
+    "author": "Pablo Picasso",
+    "category": "Getting Started"
+  },
+  {
+    "id": 6,
+    "text": "Starve your distractions, feed your focus.",
+    "author": "Unknown",
+    "category": "Focus"
+  },
+  {
+    "id": 7,
+    "text": "Focus on being productive instead of busy.",
+    "author": "Tim Ferriss",
+    "category": "Focus"
+  },
+  {
+    "id": 8,
+    "text": "If you spend too much time thinking about a thing, you’ll never get it done.",
+    "author": "Bruce Lee",
+    "category": "Focus"
+  },
+  {
+    "id": 9,
+    "text": "Think of many things; do one.",
+    "author": "Portuguese Proverb",
+    "category": "Focus"
+  },
+  {
+    "id": 10,
+    "text": "Concentrate all your thoughts upon the work at hand. The sun's rays do not burn until brought to a focus.",
+    "author": "Alexander Graham Bell",
+    "category": "Focus"
+  },
+  {
+    "id": 11,
+    "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Will Durant",
+    "category": "Consistency"
+  },
+  {
+    "id": 12,
+    "text": "Discipline is choosing between what you want now and what you want most.",
+    "author": "Abraham Lincoln",
+    "category": "Consistency"
+  },
+  {
+    "id": 13,
+    "text": "Don't count the days, make the days count.",
+    "author": "Muhammad Ali",
+    "category": "Consistency"
+  },
+  {
+    "id": 14,
+    "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+    "author": "James Clear",
+    "category": "Consistency"
+  },
+  {
+    "id": 15,
+    "text": "Success is the sum of small efforts, repeated day in and day out.",
+    "author": "Robert Collier",
+    "category": "Consistency"
+  },
+  {
+    "id": 16,
+    "text": "Done is better than perfect.",
+    "author": "Sheryl Sandberg",
+    "category": "Perfectionism"
+  },
+  {
+    "id": 17,
+    "text": "It always seems impossible until it’s done.",
+    "author": "Nelson Mandela",
+    "category": "Perfectionism"
+  },
+  {
+    "id": 18,
+    "text": "Lost time is never found again.",
+    "author": "Benjamin Franklin",
+    "category": "Time Management"
+  },
+  {
+    "id": 19,
+    "text": "Someday is not a day of the week.",
+    "author": "Janet Dailey",
+    "category": "Time Management"
+  },
+  {
+    "id": 20,
+    "text": "Do the hard jobs first. The easy jobs will take care of themselves.",
+    "author": "Dale Carnegie",
+    "category": "Time Management"
+  }
+]

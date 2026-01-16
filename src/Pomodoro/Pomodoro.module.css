@@ -1,0 +1,49 @@
+.timerDisplay {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.pomodoroBox {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.pomodoroBox button {
+    width: 100px; 
+    height: 50px;
+    font-size: 2rem;
+    margin: 10px;
+    cursor: pointer;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+.startButton {
+    background-color: hsl(120, 100%, 35%);
+}
+.stopButton {
+    background-color: hsl(0, 80%, 50%);
+}
+.resetButton {
+    background-color: hsl(236, 80%, 50%);
+}
+.startButton:hover {
+    background-color: hsl(120, 100%, 25%);
+}
+.stopButton:hover {
+    background-color: hsl(0, 80%, 40%);
+}
+.resetButton:hover {
+    background-color: hsl(236, 80%, 40%);
+}
+.startButton:active {
+    background-color: hsl(120, 100%, 20%);
+}
+.stopButton:active {
+    background-color: hsl(0, 80%, 35%);
+}
+.resetButton:active {
+    background-color: hsl(236, 80%, 35%);
+}

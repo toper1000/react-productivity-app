@@ -1,0 +1,40 @@
+src/
+│
+├── assets/                  # Images, icons, sound files
+│   ├── beep.mp3
+│   └── logo.png
+│
+├── components/              # SHARED "dumb" UI components (used everywhere)
+│   ├── Tooltip/             # Moved out of Pomodoro!
+│   │   ├── Tooltip.jsx
+│   │   └── Tooltip.module.css
+│   └── Button/              # If you create a reusable button later
+│   └── Effects/             
+│       └── QuotesRain/      
+│           ├── QuotesRain.jsx
+│           └── QuotesRain.module.css
+│
+├── features/                # The "Mini Apps" (Smart logic)
+│   ├── Pomodoro/
+│   │   ├── components/      # Components ONLY used by Pomodoro
+│   │   │   ├── CycleTracker.jsx
+│   │   │   └── PieTimer.jsx
+│   │   ├── Pomodoro.jsx     # Main entry point for this feature
+│   │   └── Pomodoro.module.css
+│   │
+│   ├── ToDoList/
+│   │   ├── ToDoList.jsx
+│   │   └── ...
+│   │
+│   └── Stopwatch/
+│
+├── layout/                  # Structural components
+│   ├── ControlPanel/        # Moved here because it controls the layout
+│   └── ProductivityApp.jsx  # The main page wrapper
+│
+├── utils/                   # Pure JavaScript helper functions
+│   ├── notifications.js     # logic for requesting permission/sending
+│   └── timeHelpers.js       # logic for formatting 120 -> "02:00"
+│
+├── App.jsx
+└── main.jsx
