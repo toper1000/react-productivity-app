@@ -1,5 +1,5 @@
 import { useState, useRef } from "react";
-import styles from "./PieTimer.module.css"
+import styles from "./PieTImer.module.css"
 import playBtn from '../assets/playBtn.avif';
 import Tooltip from "../components/Tooltip/Tooltip";
 import settingsIcon from "../assets/settingsIcon.png";
